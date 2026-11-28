@@ -25,6 +25,7 @@ You can also edit `config/territoria-server.json` and run `/territoriaadmin relo
 | `withdraw_command` / `deposit_command` | empty | Commands for the `command` economy |
 | `chest_rows` | 6 | Rows of the country chest (1–6) |
 | `max_claims` | 0 | Claim limit per country (0 = none) |
+| `max_countries` | 1 | Countries a player can belong to at once (server countries don't count, admins have no limit) |
 | `max_members` | 0 | Member limit per country (0 = none) |
 | `claim_distance` | 12 | How far (chunks) a claim can reach |
 | `max_markers` | 50 | Map markers per country |

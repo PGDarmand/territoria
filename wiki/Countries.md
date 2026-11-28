@@ -47,6 +47,18 @@ chat). Members can talk privately:
 
 A personal **sidebar** with the country info can be turned on in the settings (or `/country sidebar`).
 
+## Several countries
+
+The server decides how many countries a player can belong to at once (`max_countries`, 1 by default). Server
+countries don't count, and admins have no limit. With room for more, or more than one country, click your flag at
+the left of the tab bar:
+
+- pick the country the menu, the commands, the country chat and your name tag act for (`/country switch <country>`
+  does the same);
+- **+ Found or join a country** shows the found / rentals / warps pages; **← back** returns to your country.
+
+You are a full member of each: you pay each country's tax, and its land rules apply to you in its land.
+
 ## Leaving and disbanding
 
 - Any member can leave (Settings, or `/country leave`).
