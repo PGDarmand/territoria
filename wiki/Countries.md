@@ -63,7 +63,14 @@ the left of the tab bar:
   does the same);
 - **+ Found or join a country** shows the found / rentals / warps pages; **← back** returns to your country.
 
-You are a full member of each: you pay each country's tax, and its land rules apply to you in its land.
+Your countries must all be **allied** with each other, so nobody is ever on both sides of a war:
+
+- you can only join a country allied with every country you're already in (the same goes for invitations);
+- a country you found while already in others starts allied with them;
+- countries that share members can't end their alliance, become enemies or go to war.
+
+Admins and server countries are exempt. You are a full member of each country: you pay each one's tax, and its
+land rules apply to you in its land.
 
 ## Leaving and disbanding
 
