@@ -22,6 +22,10 @@ In the **Diplomacy** tab, every other country is **Neutral**, **Ally** or **Enem
    cancels if you leave or die. Then the chunk becomes yours, and flags standing in it switch to your flag.
 4. The war ends when the time is up, when both sides propose **peace**, or when one side **surrenders**.
 
+The server can limit when wars are fought (`war_from` / `war_to`, server time): outside those hours raids, forced
+PvP and captures stop. New countries are shielded for `new_country_shield` days (3 by default): nobody can
+declare war on them, unless they start a war themselves. The Diplomacy tab shows both.
+
 When a side surrenders, its members get a **DEFEAT** screen and the winners a **VICTORY** screen.
 
 Wars, foundings and disbands can be posted to Discord by the server (`discord_webhook`).

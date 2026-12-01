@@ -19,6 +19,12 @@ The status bar at the bottom always shows the vital signs: claims, members, bank
 
 Your country at a glance: flag, description, key numbers, the latest events and the **Home** teleport button.
 
+## Board
+
+The **Board** tab holds up to five pinned **announcements** (roles with *Change settings* post and remove them;
+online members get them in the chat) and the **weekly goals**: claim new land, play together, fill the bank and
+welcome a new member. Each goal reached before Monday pays `goal_reward` into the bank.
+
 ## Settings
 
 Members with the *Edit settings* rule can change:

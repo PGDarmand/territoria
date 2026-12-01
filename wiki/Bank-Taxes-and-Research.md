@@ -26,6 +26,11 @@ When the server turns on `treasury` (items economy only), the money lives in a *
 - enemies at war who may open containers during raids can **loot** it. Your members are warned;
 - if it is broken or blown up, the money is safe: get a new block from the Bank page.
 
+### Transfers
+
+Type an amount and click **Send ▾** to pick another country: the money goes from your bank to theirs (needs
+*Withdraw from the bank*). `/country pay <country> <amount>` does the same. Both banks log it.
+
 ## Country chest
 
 A shared chest (up to 6 rows, `chest_rows`) opened from the **Bank** tab, for roles with *Use the country chest*.
@@ -40,6 +45,9 @@ Members with *Set taxes* choose a **tax**: one default amount, and optionally a 
 how often it is paid with the **per hour / per day / per week** button. Once per period, every online member
 (except the leader) pays their role's tax into the bank. A member who can't pay is told and tried again the next
 period. The server caps the tax with `max_tax`, which is per day: a 24th of it per hour, 7 times it per week.
+
+When the server sets `max_tax` to 0, taxes are off: the tax card says so and nobody pays. Lowering `max_tax` also
+lowers taxes that were set higher.
 
 ## Research
 

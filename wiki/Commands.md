@@ -12,6 +12,7 @@ them to type them.
 | `/country invite <player>` · `/country kick <player>` | Invite / remove a member |
 | `/country leave` · `/country disband` | Leave / delete your country |
 | `/country switch <country>` | Pick which of your countries the menu and commands act for |
+| `/country pay <country> <amount>` | Send bank money to another country |
 | `/country claim` · `/country unclaim` | Claim / release the chunk you stand in |
 | `/country home` | Teleport to the capital |
 | `/country info [name]` · `/country list` | Country details / every country |
@@ -48,6 +49,7 @@ Needs `territoria.admin` (operators by default). `/territoriaadmin help` lists t
 | `/territoriaadmin setlevel <country> <level>` | Set a research level |
 | `/territoriaadmin endwar <country>` | End all wars of a country |
 | `/territoriaadmin manage <country>` | Run a country's panel without joining it |
+| `/territoriaadmin import ftbchunks [confirm]` | Count, then import, FTB Chunks teams and claims as countries |
 | `/territoriaadmin servercountry <country> <true\|false>` | Make a country a server country (spawn, towns) or a normal one |
 | `/territoriaadmin delete <country>` | Delete a country |
 | `/territoriaadmin reload` | Reload the config file and the server logo |

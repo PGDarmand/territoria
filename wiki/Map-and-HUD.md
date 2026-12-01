@@ -13,6 +13,9 @@ map. Your personal markers are kept per world the same way.
 - hover a chunk to see who owns it;
 - capitals are marked with a star.
 
+With **JourneyMap** installed, every country's land also shows on JourneyMap's minimap and full map, in its color
+(hover a territory for its name). Nothing to set up.
+
 ### Markers
 
 Countries can put **markers** on the map (*Manage markers* rule): home, flag, star, sword, skull, pickaxe,

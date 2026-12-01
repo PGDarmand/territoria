@@ -35,13 +35,16 @@ You can also edit `config/territoria-server.json` and run `/territoriaadmin relo
 | `claims_per_active` | 0 | Power: claims per active member (0 = off) |
 | `active_days` | 14 | Days a member stays "active" after being seen |
 | `war_hours` | 24 | Length of a war |
+| `war_from` / `war_to` | 0 / 24 | Hours (server time) when raids, war PvP and captures work; 0 → 24 = all day, 20 → 2 passes midnight |
+| `new_country_shield` | 3 | Days a new country can't receive a war declaration (ends if it declares one) |
 | `war_grief` | 1 | 1 = raiding: enemies at war get the `war_rules` in each other's land |
 | `war_rules` | all land rules | Land rules raiders get, comma-separated (e.g. `containers,doors`) |
 | `war_explosions` | 0 | 1 = TNT lit by an enemy at war breaks blocks even where explosions are off |
 | `locked_rules` | empty | Rules countries can't change, comma-separated (e.g. `ender_pearls,fire`) |
 | `capture_seconds` | 60 | Time to capture a chunk |
 | `teleport_warmup` / `teleport_cooldown` | 5 / 60 | Seconds for the home teleport |
-| `max_tax` | 100 | Highest tax per day (hourly taxes get a 24th, weekly ones 7 times) |
+| `max_tax` | 100 | Highest tax per day, also for taxes already set (hourly taxes get a 24th, weekly ones 7 times); 0 = no taxes |
+| `goal_reward` | 50 | Paid to the bank for each weekly goal reached; 0 = no weekly goals |
 | `plot_days` | 30 | Longest rent one payment can buy, in days |
 | `max_level` | 5 | Number of research levels (1–50) |
 | `level_cost` | 100 | Price of research level 1 |

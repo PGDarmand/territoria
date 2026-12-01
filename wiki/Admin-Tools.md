@@ -38,6 +38,13 @@ also have no limit on the countries they found.
 server, for the spawn or towns: it can't be at war (its wars end), pays no upkeep, has no claim limit, stays out of
 the ranking and shows as *Server land* on the map. It is still run from its panel like any country.
 
+## Importing FTB Chunks
+
+Moving from FTB Chunks? `/territoriaadmin import ftbchunks` reads its save files in the world folder (FTB Chunks
+doesn't need to be installed) and tells how many teams and chunks it found. `/territoriaadmin import ftbchunks
+confirm` turns each team into a country led by its owner, with its members and claims; chunks already owned by a
+country are skipped. Back up the world first.
+
 ## Bypass
 
 **Bypass: ON** (or `/territoriaadmin bypass`) lets you build and open everything in every claim until you turn it
