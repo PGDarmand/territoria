@@ -2,7 +2,7 @@
 
 ## Install
 
-1. Put the jar for your loader (`territoria-neoforge-…jar`, or `territoria-fabric-…jar` plus Fabric API) in the server's `mods/` folder.
+1. Put the jar for your loader and your Minecraft version (`territoria-forge-…jar`, `territoria-neoforge-…jar`, or `territoria-fabric-…jar` plus Fabric API) in the server's `mods/` folder.
 2. Every player installs the **same jar**. A player without it is refused at login with a clear message.
 3. Start the server once. Territoria creates `config/territoria-server.json` and `config/territoria/README.txt`.
 

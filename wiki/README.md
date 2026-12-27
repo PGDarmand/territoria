@@ -4,7 +4,7 @@
 with custom roles, fill a shared bank, rent out apartments, make allies and go to war. Everything is done from
 clean, custom menus. Commands exist, but you never need them.
 
-- Minecraft **1.21.1**, Java 21, **NeoForge 21.1.219+** or **Fabric Loader 0.16.10+** (with Fabric API): one jar per loader, same features
+- Minecraft **1.18.2, 1.19.2, 1.20.1, 1.21.1, 1.21.11 or 26.3**, with **Forge**, **NeoForge** (1.20.1 and newer) or **Fabric** (with Fabric API): one jar per version and loader, same features. NeoForge needs at least 21.1.219 (1.21.1), 21.11.48 (1.21.11) or 26.3.0.119 (26.3)
 - Install it on the **server and on every player's client** (menus, map and HUD run on the client)
 - Available in **English** and **French** (it follows the game language)
 
