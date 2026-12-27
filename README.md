@@ -1,11 +1,21 @@
 # Territoria
 
-Countries, claims, diplomacy and wars for Minecraft 1.21.1 (NeoForge), all from clean custom menus.
+Countries, claims, diplomacy and wars for Minecraft (Forge, NeoForge and Fabric), all from clean custom menus.
 
 Found a country, claim land right on the map, organise members with custom roles, fill a shared bank, rent out
 apartments, make allies and go to war.
 
-- Minecraft **1.21.1**, **NeoForge 21.1.219+**, Java 21
+- One jar per Minecraft version and loader, same features everywhere:
+
+| Minecraft | Forge | NeoForge | Fabric (with Fabric API) |
+|---|---|---|---|
+| 26.3 | ✅ | ✅ 26.3.0.119+ | ✅ |
+| 1.21.11 | ✅ | ✅ 21.11.48+ | ✅ |
+| 1.21.1 | ✅ | ✅ 21.1.219+ | ✅ |
+| 1.20.1 | ✅ | ✅ use the Forge jar | ✅ |
+| 1.19.2 | ✅ | – | ✅ |
+| 1.18.2 | ✅ | – | ✅ |
+
 - Install it on the **server and on every player's client**
 - Available in **English** and **French**
 
